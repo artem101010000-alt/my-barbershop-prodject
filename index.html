@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AMET BARBERSHOP</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #111;
+    color: white;
+}
+
+header {
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 8%;
+    background: #0b0b0b;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #d4a017;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #d4a017;
+}
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background:
+        linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.8)),
+        url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1600&q=80")
+        center/cover;
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #d4a017;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #ddd;
+    margin-bottom: 35px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #d4a017;
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 80px 8%;
+}
+
+.title {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.title span {
+    color: #d4a017;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #1b1b1b;
+    padding: 35px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #292929;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #d4a017;
+}
+
+.card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.price {
+    color: #d4a017;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.masters {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.master {
+    background: #1b1b1b;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.master img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.master h3 {
+    margin: 20px 0 5px;
+}
+
+.master p {
+    color: #aaa;
+    padding-bottom: 20px;
+}
+
+.about {
+    background: #181818;
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #bbb;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    margin: 15px;
+    color: #ccc;
+    font-size: 18px;
+}
+
+footer {
+    background: #080808;
+    padding: 30px;
+    text-align: center;
+    color: #777;
+}
+
+@media (max-width: 800px) {
+
+    header {
+        padding: 0 5%;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .services,
+    .masters {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 60px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">AMET BARBERSHOP</div>
+
+    <nav>
+        <a href="#services">Услуги</a>
+        <a href="#masters">Мастера</a>
+        <a href="#about">О нас</a>
+        <a href="#contact">Контакты</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>
+            Твой стиль.<br>
+            Твой <span>барбершоп.</span>
+        </h1>
+
+        <p>
+            Мужские стрижки, оформление бороды
+            и настоящий барберский сервис.
+        </p>
+
+        <a href="#contact" class="btn">
+            Записаться
+        </a>
+
+    </div>
+
+</section>
+
+<section id="services">
+
+    <h2 class="title">
+        Наши <span>услуги</span>
+    </h2>
+
+    <div class="services">
+
+        <div class="card">
+            <h3>Мужская стрижка</h3>
+            <p>Подбор стрижки и профессиональная работа мастера</p>
+            <br>
+            <div class="price">5 000 ₸</div>
+        </div>
+
+        <div class="card">
+            <h3>Оформление бороды</h3>
+            <p>Форма, контуры и уход за бородой</p>
+            <br>
+            <div class="price">3 000 ₸</div>
+        </div>
+
+        <div class="card">
+            <h3>Стрижка + борода</h3>
+            <p>Полный комплекс для идеального образа</p>
+            <br>
+            <div class="price">7 000 ₸</div>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="masters">
+
+    <h2 class="title">
+        Наши <span>мастера</span>
+    </h2>
+
+    <div class="masters">
+
+        <div class="master">
+            <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=80">
+            <h3>Александр</h3>
+            <p>Барбер • 5 лет опыта</p>
+        </div>
+
+        <div class="master">
+            <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=80">
+            <h3>Данияр</h3>
+            <p>Барбер • 4 года опыта</p>
+        </div>
+
+        <div class="master">
+            <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=700&q=80">
+            <h3>Максим</h3>
+            <p>Барбер • 6 лет опыта</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="about" class="about">
+
+    <h2 class="title">
+        О <span>нас</span>
+    </h2>
+
+    <p>
+        AMET BARBERSHOP — место, где классический барберский
+        стиль встречается с современными тенденциями.
+        Мы создаём образ, который подходит именно тебе.
+    </p>
+
+</section>
+
+<section id="contact" class="contact">
+
+    <h2 class="title">
+        <span>Запишись</span> к нам
+    </h2>
+
+    <p>📍 Алматы, Казахстан</p>
+    <p>📞 +7 700 000 00 00</p>
+    <p>📱 Instagram: @amet_barbershop</p>
+
+    <br>
+
+    <a href="tel:+77000000000" class="btn">
+        Позвонить
+    </a>
+
+</section>
+
+<footer>
+    © 2026 AMET BARBERSHOP
+</footer>
+
+</body>
+</html>
